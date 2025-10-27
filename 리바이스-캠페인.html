@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>About Levi’s</title>
+
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="로고.png" class="no-filter"
+          width="155" alt="Levi's Logo">
+        </a>
+      </div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="리바이스-브랜드소개.html" class="active">About</a></li>
+          <li><a href="리바이스-제품.html">Products</a></li>
+        </ul>
+      </nav>
+
+       <!-- 폰트 불러오기 -->
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+      
+    </header>
+  
+    <style>
+
+main {
+  font-family: 'Pretendard Variable', sans-serif;
+  margin-left: 4%;
+  margin-right: 4%;
+}
+            h1{
+              font-family: 'Pretendard Variable', sans-serif;
+                font-size: 450%;
+                text-align: center;
+                margin-bottom: 0%;
+            }
+            
+.all-1 {
+  display: flex;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 8%;
+}
+
+/* 제목 + 이미지 묶음 */
+.img-wrap {
+  display: flex;
+  flex-direction: column; /* 세로 정렬 (제목 위, 이미지 아래) */
+  align-items: center;    /* 제목/이미지 중앙 정렬 */
+  width: 350px;
+  gap: 15px;
+}
+
+/* 제목 */
+.img-wrap h2 {
+  margin-bottom: 10px;
+  border-left: 4px solid #b30000;
+  padding-left: 10px;
+  color: #111;
+  font-size: 36px;
+  align-self: flex-start; /* 왼쪽 정렬로 이동 */
+}
+
+/* 이미지 */
+.img-wrap img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+/* 오른쪽 본문 */
+.text-wrap {
+  flex: 1;
+  font-size: 106%;
+  line-height: 1.4;
+}
+
+
+        /* 제목은 전체 폭, 아래 콘텐츠와 간격만 */
+        .sec-title {
+          margin: 0 0 12px 0;
+          border-left: 4px solid #b30000;
+          padding-left: 10px;
+          color: #111;
+          font-size: 36px;
+          margin-bottom: 30px;
+        }
+
+        /* 이미지+본문 행만 좌우 배치 */
+        .row-2 {
+          display: flex;
+          align-items: flex-end; /* 하단 맞추려면 flex-end */
+          gap: 30px;                  /* 사진-본문 사이 간격 0 */
+        }
+
+        /* 왼쪽: 이미지 폭 고정 */
+        .img-wrap-2 {
+          flex: 0 0 350px;         /* ← 폭 350px로 고정 & 수축 금지 */
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .img-wrap-2 img {
+          display: block;
+          width: 100%;
+          height: auto;
+          border-radius: 8px;
+        }
+
+        /* 오른쪽: 본문은 남는 공간 */
+        .text-wrap-2 {
+          flex: 1;
+          margin-left: 0;
+          padding-left: 0;
+          font-size: 106%;
+          line-height: 1.4; /* 글줄 간격 — 글씨 크기의 1.6배 */
+          list-style-type: none;
+        }
+
+        .text-wrap-2 p { 
+          margin-top: 0; 
+        }
+
+        .last {
+        display: inline;
+        box-shadow: inset 0 -10px 0 #ffe0e0; 
+        /*-10px은 highlight의 두께*/
+        margin-top: 30%;
+        }
+
+        ol p {
+          font-size: 90%;
+        }
+
+
+    </style>
+<main>
+  <h1>Campaigns</h1>
+
+<div class="all-1">
+  <div class="img-wrap">
+    <h2>Water&nbsp;Less™ 공법</h2>
+    <img src="워터리스.jpg" alt="Water Less 공법" />
+  </div>
+
+  <div class="text-wrap">
+    <p>
+      리바이스(Levi’s)는 데님 생산 과정에서 발생하는 과도한 수자원<br> 사용 문제를 해결하기 위해 
+      2011년 Water Less™ 공법을 개발하였다.<br> 이 기술은 데님 워싱(세탁 및 마감) 과정에서의 
+      물 사용량을 최소화하기<br> 위한 절수형 생산 방식으로, 기존 공정 대비 최대 96%의 물 절감 효과를 가져왔다.
+    </p>
+    <p>
+      일반적으로 한 벌의 청바지를 제작하는 데 약 3,000~10,000리터의 물이 사용되지만, 
+      <br>Water Less™ 공법을 적용한 제품은 자갈, 오존, 공기(Air Wash) 등의 대체 마감 기술을
+      활용하여 <br>반복적인 세탁 단계를 줄이고, 염색 공정의 잔류수를 재활용함으로써 물 낭비를 대폭 감소시킨다.
+    </p>
+    <p>
+      그 결과 리바이스는 누적 약 30억 리터 이상의 물 절감을 달성하였으며, 
+      <br>현재 전체 데님 제품 중 약 70% 이상이 이 공법을 통해 생산되고 있다. 
+      <br>또한 리바이스는 Water Less™ 기술을 오픈소스로 공개하여 다른 패션 브랜드들도 해당 
+      절수 <br> 기술을 활용할 수 있도록 지원함으로써, 패션 산업 전반의 지속가능한 생산체계 확산에 기여하고 있다.
+    </p>
+  </div>
+</div>
+
+
+
+<div class="all-2">
+  
+    <h2 class="sec-title">Recycle & Reuse 프로그램</h2>
+
+    <div class="row-2">
+      <div class="img-wrap-2">
+        <img src="리사이클.jpg">
+      </div>    
+
+    <div class="text-wrap-2">
+        <p class="first">
+          리바이스는 의류의 수명을 연장하고 폐기물을 최소화하기 위해 
+          리사이클(Recycle)과 리유즈(Reuse) 중심의 <br> 순환형 프로그램을 운영하고 있다. 
+        </p>
+
+         <ol>     
+            <li>
+              <strong>Levi’s® SecondHand</strong>
+                <p>
+                  소비자로부터 중고 리바이스 제품을 매입하여 세척·보수 후 다시 판매하는 공식 리세일
+                  플랫폼. <br>이를 통해 제품의 생애주기를 연장함으로써 신규 생산으로 인한 자원 소모와
+                  탄소 배출을 <br>줄이는 효과를 거두었다.
+                </p>
+            </li>    
+
+            <li>
+              <strong>Trade-In</strong>
+                <p>
+                  고객이 사용하지 않는 청바지를 반납하면 일정 금액의 기프트 카드를 지급하여,
+                  <br>재사용과 재순환에 대한 참여를 유도한다.
+                </p>
+            </li>
+
+            <li>
+               <strong>Levi’s® Tailor Shop</strong>
+                <p>
+                  청바지의 수선, 자수, 패치워크, 커스터마이징 등의 서비스를 제공하며, <br>
+                  ‘Repair, Reimagine, Recycle’이라는 슬로건 아래 의류를 버리지 않고 
+                  <br>새로운 형태로 되살리는 문화를 확산시키고 있다.<br> 리바이스의 내부 연구에 따르면, 
+                  청바지를 단 9개월 더 착용할 경우 탄소 배출과 물 소비량이 약<br> 20~30% 감소하는 것으로 
+                  나타나, 이러한 프로그램은 환경적 측면에서도 실질적인 효과를 입증하고 있다. 
+                </p>
+              </li>
+          </ol>
+
+            <p class="last">이처럼 리바이스의 리사이클 & 리유즈 프로그램은 단순한 중고 판매를 넘어, 
+                  <br>소비자 참여를 기반으로 한 지속가능한 패션 생태계 구축의 모델로 평가된다.
+            </p>
+        </div>
+  </div>
+</div>
+    
+    <!-- SNS 아이콘 영역 -->
+        <div class="social-icons">
+            <a href="https://www.instagram.com/levis/" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+            </a>
+            <a href="https://www.facebook.com/Levis/" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+            </a>
+            <a href="https://www.youtube.com/user/levis" target="_blank">
+                <img src="https://i.postimg.cc/mDxH7m0s/youtube-color-svgrepo-com.png" alt="YouTube">
+            </a>
+        </div>
+      </main>
+  </body>
+  </html>

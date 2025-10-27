@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>About Levi’s</title>
+
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="로고.png" class="no-filter"
+          width="155" alt="Levi's Logo">
+        </a>
+      </div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="리바이스-브랜드소개.html" class="active">About</a></li>
+          <li><a href="리바이스-제품.html">Products</a></li>
+        </ul>
+      </nav>
+
+       <!-- 폰트 불러오기 -->
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+      
+    </header>
+
+        <style>
+
+/* .no-filter 붙은 이미지는 전역 스타일에서 제외 */
+
+            img { border-radius: 8px; }
+
+            img.no-filter 
+            { border-radius: 0 !important; }
+
+
+            *{
+              font-family: 'Pretendard Variable', sans-serif;
+              line-height: 1.4; /* 글줄 간격 — 글씨 크기의 1.6배 */
+            }
+
+            .brand-text, .history-text, .culture-text, .today-text
+            {
+              font-size: 116%;
+              color: rgb(0, 0, 0);
+              line-height: 1.4; /* 글줄 간격 — 글씨 크기의 1.6배 */
+            
+
+            }
+
+            h1{
+              font-family: 'Pretendard Variable', sans-serif;
+                font-size: 450%;
+                text-align: center;
+                margin-bottom: 0%;
+            }
+
+            .b1{
+                font-size: 135%;
+                text-align: center;
+                margin-bottom: 8%;
+            }
+
+            h2{
+                font-size: 200%;
+                margin-bottom: 2%;
+            }
+
+
+            .all-brand{
+                display: flex;            /* 옆으로 배치 */
+                align-items: center;      /* ✅ 세로 중앙 정렬 */
+                gap: 30px;                /* 이미지와 글 사이 간격 */
+                margin-left: 60px;        /* 전체 왼쪽 여백 */
+                margin-right: 60px;       /* 전체 오른쪽 여백 */
+            }
+
+            .all-brand a{
+                display: block;        /* 한 줄 전체 차지 (본문 아래로 배치) */
+                margin-top: 10px;      /* 본문과 간격 조금 */
+                color: #A50716;        /* Levi’s 레드 */
+                text-decoration: none; /* 밑줄 제거 */
+            }
+
+        .all-history{
+        display: flex;                 /* 옆으로 배치 */
+        flex-direction: row-reverse;   /* 이미지 오른쪽 / 텍스트 왼쪽이 원하면 유지 */
+        align-items: center;       /* 중앙 정렬 */
+        gap: 30px;                     /* 간격 */
+        margin: 150px 60px 0;          /* 좌우 여백 + 위 여백 */
+      }
+
+      /* 텍스트 컨테이너 */
+      .history-2text{
+        max-width: 600px;
+      }
+
+      /* 제목과 본문 기본 정렬(세로) — 기본이 column이라 별도 설정 불필요하지만 안전하게 */
+      .history-2text h2{
+        margin: 0 0 10px 0;
+      }
+
+      .history-2text p{
+        line-height: 1.6;
+        margin: 0;
+      }
+
+
+.values-title {
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 150px;
+}
+
+/* 표 길이를 텍스트만큼만 */
+.brand-values {
+  width: auto;             /* ✅ 자동 길이 */
+  margin: 30px auto;       /* 가운데 정렬 */
+  border-collapse: collapse;
+  font-size: 120%;
+  line-height: 1.6;
+}
+
+/* 셀 스타일 */
+.brand-values td {
+  border-bottom: 0.5px solid rgba(0,0,0,0.08);
+  padding: 12px 20px;
+}
+
+/* 왼쪽 열(가치명) */
+.brand-values td:first-child {
+  text-align: left;
+  font-weight: bold;
+  color: #A50716;
+  white-space: nowrap;  /* ✅ 줄바꿈 방지 → 길이 계산 정확 */
+}
+
+/* 오른쪽 열(설명문) */
+.brand-values td:last-child {
+  text-align: left;
+  color: #333;
+}
+
+/* 마지막 줄 밑줄 제거 */
+.brand-values tr:last-child td {
+  border-bottom: none;
+}
+
+/* 상단: 왼쪽 이미지 + 오른쪽 텍스트 */
+.culture-hero {
+  display: flex;
+  align-items: center;    /* 세로 중앙 정렬 */
+  gap: 28px;              /* 이미지-텍스트 간격 */
+  margin: 40px 60px;      /* 좌우 여백 */
+}
+
+.culture-hero-img {
+  width: 260px;           /* 필요에 맞게 조절 */
+  
+  flex-shrink: 0;         /* 이미지 줄어들지 않게 */
+}
+
+.culture-2text {
+  flex: 1;                /* 남은 공간 채움 */
+  min-width: 0;           /* 긴 텍스트 줄바꿈 허용 */
+}
+
+.culture-title {
+  margin: 0 0 10px 0;     /* 제목-본문 간격 */
+  text-align: left;       /* 필요시 조정 */
+}
+
+                .culture-text {
+                    margin: 0;
+                    line-height: 1.6;
+                }
+
+                        .all-culture {
+                            max-width: 1000px;
+                            margin: 0 auto; /* 화면 폭이 바뀌어도 항상 가운데 */
+                            padding: 0 20px;
+                            margin-top: 150px;
+                        }
+
+                        /* 상단: 사진1 + 텍스트 (왼쪽 기준) */
+                        .culture-hero {
+                            display: flex;
+                            align-items: center;   /* 필요시 center / flex-start */
+                            gap: 36px;
+                            margin: 40px 0;        /* ✅ 좌우 마진 제거 (0) → wrapper의 왼쪽선과 맞춤 */
+                        }
+
+                        .culture-hero,
+                        .culture-gallery {
+                            margin: 0 auto;        /* 좌우 여백 제거 */
+                            padding-left: 0;       /* 왼쪽 기준 동일 */
+                        }
+
+                        .culture-hero-img {
+                            width: 450px;   /* ✅ 여기 숫자를 키우면 사진 커짐 */
+                            height: auto;   /* 비율 유지 */
+                            object-fit: cover;
+                            margin-left: 0;          /* ✅ 왼쪽 들여쓰기 제거 */
+                            display: block;
+                        }
+
+
+                        /* 하단 갤러리도 왼쪽 기준 */
+                        .culture-gallery {
+                            display: flex;
+                            justify-content: flex-start;  /* ✅ 가운데 말고 왼쪽 정렬 */
+                            gap: 16px;
+                            margin: 20px 0 40px;          /* ✅ 좌우 마진 제거 (0) */
+                        }
+
+                        /* 갤러리 이미지 크기 통일 */
+                        .culture-gallery img {
+                            height: 360px;
+                            width: auto;
+                            object-fit: cover;
+                        }
+
+
+                            /* 반응형 (화면 좁을 때) */
+                            @media (max-width: 768px) {
+                            .culture-hero {
+                                flex-direction: column;
+                                align-items: center;
+                                text-align: center;
+                            }
+
+                            .culture-hero-img {
+                                width: 100%;
+                                max-width: 400px;
+                            }
+
+                            .culture-2text {
+                                text-align: center;
+                            }
+                            }
+.all-today {
+  display: flex;
+  flex-direction: column;  /* 세로 정렬 */
+  align-items: center;     /* 가로축 중앙 */
+  text-align: center;      /* 텍스트 중앙 */
+  margin: 60px 0;
+  margin-top: 150px;
+  margin-bottom: 0%;
+}
+
+.today {
+  display: flex;
+  align-items: center;     /* 세로 중앙 */
+  justify-content: center; /* 가로 중앙 */
+  gap: 30px;
+}
+
+.today-img {
+  width: 340px;
+  
+}
+
+.today-2text {
+  max-width: 600px;        /* 너무 넓지 않게 */
+}
+
+
+
+
+
+        </style>
+	<body>
+
+        <h1>About Levi’s</h1>
+            <p>
+                <div class="b1">
+                 1853년, 리바이 스트라우스가 미국 샌프란시스코에서 시작한 작은 의류 회사는 
+                 지금 전 세계가 사랑하는 청바지 브랜드로 성장했습니다.
+                    <br> 리바이스는 단순한 옷이 아닌, 자유와 개성, 진정성의 상징입니다.
+                </div>
+            </p>
+
+                <p>
+                     <div class="all-brand">
+                        <img src="철학.jpg" height="600">
+                        <div class="brand-2text">
+                         <h2>브랜드 철학</h2>
+                            <div class="brand-text">
+                                <p>
+                                    리바이스는 언제나 ‘진짜 나다움(Authenticity)’을 믿습니다. 유행을 따르기보다 자신만의 스타일을 표현하고, 편안함 속에서도 자신감을 잃지 않는 모든 사람들을 위해 만들어집니다.
+                                    <p>우리의 청바지는 한 시대를 넘어, 세대와 문화의 경계를 잇는 상징이 되어왔습니다.</p>
+                                    <p>하지만 리바이스가 추구하는 진정성은 자신을 표현하는 자유에만 머물지 않습니다. 우리는 옷을 통해 지속가능한 
+                                      미래를 함께 만들어가고자 합니다. Water Less® 기술, 재활용 섬유, 윤리적 생산 과정을 통해 지구의 
+                                      자원을 아끼고, 사람과 환경이 조화를 이루는 패션을 <br>실천하고 있습니다.</p>
+                                    <p>리바이스에게 지속가능성은 하나의 트렌드가 아니라, 오랫동안 사랑받는 브랜드가 
+                                      <br>지켜야 할 책임이자 철학입니다.</p>
+                                </p>
+                             </div>   
+                            <a href="리바이스-캠페인.html" target="_blank">
+                                 리바이스의 지속가능 캠페인 더 알아보기 →
+                            </a>
+                        </div>
+                    </div>
+                </p>
+
+
+                <p>
+                    <div class="all-history">
+                        <img src="리바이스 아저씨.png" width="600">
+                          <div clss="histroy-2text">
+                            <h2>창립 이야기</h2>
+                            <div class="history-text">
+                             
+                                <p>
+                                    1853년, 독일 이민자 리바이 스트라우스(Levi Strauss)는 미국 서부의 골드러시 시대에 샌프란시스코로 향했습니다. 그곳에서 그는 금을 찾던 광부들의 낡은 작업복을 보며, 더 오래 입을 수 있는 옷의 필요성을 깨달았습니다.
+                                    리바이는 튼튼한 천막용 캔버스 천으로 내구성이 뛰어난 바지를 만들어냈고, 이 옷은 거친 노동 속에서도 쉽게 해지지 않아 광부들 사이에서 큰 인기를 얻었습니다.
+                                    <br><br>이후 그는 재단사 제이컵 데이비스(Jacob Davis)와 함께 청바지에 리벳(금속 단추)을 박는 혁신적인
+                                    <br> 아이디어를 떠올렸고, 1873년, 세계 최초의 청바지 501®이 탄생했습니다. 이것이 바로 
+                                    오늘날<br> 리바이스의 시작이자, “시간이 지나도 변하지 않는 옷”의 출발점이 되었습니다.
+                                    <br><br>리바이스의 이야기는 단순한 옷의 발명이 아니라, 필요에서 시작된 혁신, 그리고 오래 입을 수 있는
+                                    <br> 지속가능성의 첫 걸음이었습니다. 그 정신은 지금도 이어져, 리바이스는 시대가 바뀌어도 
+                                    <br>지속 가능하고 진정성 있는 패션을 만들어가고 있습니다.
+                                </p>
+
+                            </div>
+                          </div>  
+                    </div>
+                </p>
+
+                
+        <h2 class="values-title">브랜드 가치</h2>
+
+            <table class="brand-values">
+                <tr>
+                    <td>품질 (Quality)</td>
+                    <td>시대가 변해도 변하지 않는 내구성과 신뢰성</td>
+                </tr>                
+                <tr>
+                    <td>지속가능성 (Sustainability)</td>
+                    <td>더 나은 지구를 위한 책임 있는 선택</td>
+                </tr>
+                <tr>
+                    <td>자유 (Freedom)</td>
+                    <td>누구나 자신을 표현할 수 있는 옷</td>
+                </tr>
+                <tr>
+                    <td>포용성 (Inclusivity)</td>
+                    <td>나이, 성별, 인종에 상관없이 모두를 위한 브랜드</td>
+                </tr>
+
+            </table>
+        
+            <div class="all-culture">
+                <!-- 상단 히어로 섹션: 왼쪽 이미지 + 오른쪽 제목/본문 -->
+                <div class="culture-hero">
+                    <img src="문화01.jpg" alt="리바이스 문화 1" class="culture-hero-img">
+
+                <div class="culture-2text">
+                    <h2 class="culture-title">리바이스와 문화</h2>
+                      <p class="culture-text">
+                      리바이스는 단순한 의류 브랜드가 아니라, 음악, 예술, 영화,<br>
+                      청춘 문화를 함께 만들어온 문화의 아이콘입니다.<br>
+                      록 밴드의 무대 위, 자유를 외친 거리의 젊은이들,<br>
+                      그리고 일상의 평범한 사람들까지.<br><br>
+                      모두 리바이스와 함께 자신만의 이야기를 써왔습니다.
+                      </p>
+                </div>
+                </div>
+
+                <!-- 하단 갤러리: 사진 3장 가로 일렬 -->
+                <div class="culture-gallery">
+                    <img src="문화02.jpg" alt="리바이스 문화 2">
+                    <img src="문화03.jpg" alt="리바이스 문화 3">
+                    <img src="문화04.jpg" alt="리바이스 문화 4">
+                </div>
+            </div>
+
+            <div class="all-today">
+                <div class="today">
+                    <img src="오늘의 리바이스.jpg" alt="오늘의 리바이스" class="today-img">
+
+                    <div class="today-2text">
+                        <h2>오늘의 리바이스</h2>
+                         <div class="today-text">
+                            <p>
+                            오늘날 리바이스는 전 세계 100여 개국에서 사랑받으며, 
+                            <br>끊임없이 새로운 시도와 협업을 이어가고 있습니다. 
+                            <br>그러나 그 중심에는 언제나 같은 믿음이 있습니다.
+                            <br><br>“리바이스는 단순한 옷이 아니라, 삶의 한 부분이다.”
+                            </p>
+                          </div> 
+                    </div>
+                </div>
+            </div>
+
+        <!-- SNS 아이콘 영역 -->
+        <div class="social-icons">
+            <a href="https://www.instagram.com/levis/" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+            </a>
+            <a href="https://www.facebook.com/Levis/" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+            </a>
+            <a href="https://www.youtube.com/user/levis" target="_blank">
+                <img src="https://i.postimg.cc/mDxH7m0s/youtube-color-svgrepo-com.png" alt="YouTube">
+            </a>
+        </div>
+
+	</body>
+</html>
+
+
